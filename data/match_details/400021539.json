@@ -944,6 +944,6 @@
   "raw_available": true,
   "details_error": null,
   "source_url": "https://api.fifa.com/api/v3/live/football/17/285023/289289/400021539?language=en",
-  "updated_at_utc": "2027-01-02T03:31:08.927231+00:00",
-  "updated_at_poland": "2027-01-02T04:31:08.927235+01:00"
+  "updated_at_utc": "2027-01-02T10:45:00.727636+00:00",
+  "updated_at_poland": "2027-01-02T11:45:00.727641+01:00"
 }
